@@ -21,9 +21,9 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
         {navigationItems.map(({ label, to, icon: Icon }) => (
           <NavLink
             className={({ isActive }) =>
-              `inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-full px-3 text-[13px] font-medium no-underline transition-colors max-[1200px]:px-2.5 ${
+              `inline-flex min-h-12 shrink-0 items-center justify-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-2.5 ${
                 isActive
-                  ? "bg-gradient-to-r from-[#7540ff] to-[#6200ed] text-white shadow-[0_0_14px_rgba(125,68,255,0.5)]"
+                  ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
                   : isLight
                     ? "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
                     : "text-slate-100 hover:bg-white/10 hover:text-white"
