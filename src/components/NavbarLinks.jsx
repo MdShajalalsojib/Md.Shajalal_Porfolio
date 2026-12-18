@@ -73,7 +73,10 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
               </button>
             </div>
 
-            <nav className="mt-6 flex flex-col gap-2" aria-label="Side navigation">
+            <nav
+              className="mt-6 flex flex-col gap-2"
+              aria-label="Side navigation"
+            >
               {navigationItems.map(({ label, to, icon: Icon }) => (
                 <NavLink
                   className={({ isActive }) =>

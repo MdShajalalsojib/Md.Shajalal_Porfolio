@@ -42,7 +42,7 @@ function Navbar({ isLight, onToggleTheme }) {
           <span className="h-14 w-14 shrink-0 overflow-hidden rounded-full border-2 border-cyan-300 bg-[#10112f] shadow-[0_0_14px_rgba(0,217,255,0.72),inset_0_0_12px_rgba(0,217,255,0.25)] max-[560px]:h-10 max-[560px]:w-10">
             <img
               className="h-full w-full object-cover"
-              src="https://i.ibb.co.com/MDtWtVhC/Untitled-design.png"
+              src="https://i.ibb.co.com/9RhynPn/sojib-2.png"
               alt="Md. Shajalal"
             />
           </span>
