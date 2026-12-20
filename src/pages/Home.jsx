@@ -2,12 +2,9 @@ import Banner from '../components/Banner.jsx';
 
 function Home() {
   return (
-    <main className="relative">
+    <div className="-mx-6 -my-10 text-left">
       <Banner />
-      <p className="absolute bottom-[20px] left-[7.5%] font-[cursive] text-[23px] italic text-white">
-        Code · Create · Innovate
-      </p>
-    </main>
+    </div>
   );
 }
 
