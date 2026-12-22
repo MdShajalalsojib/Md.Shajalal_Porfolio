@@ -2,6 +2,7 @@ import Banner from '../components/Banner.jsx';
 import About from './About.jsx';
 import Education from './Education.jsx';
 import Skills from './Skills.jsx';
+import Contact from './Contact.jsx';
 
 function Home() {
   return (
@@ -10,6 +11,7 @@ function Home() {
       <About/>
       <Skills />
       <Education />
+      <Contact />
     </div>
   );
 }
