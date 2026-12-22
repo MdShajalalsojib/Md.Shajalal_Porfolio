@@ -3,7 +3,7 @@ import { FaEnvelope, FaMapMarkerAlt, FaPhoneAlt, FaCommentDots } from "react-ico
 const contactDetails = [
   { label: "Email", value: "mdshahjalalsojib@gmail.com", icon: FaEnvelope, href: "mailto:mdshahjalalsojib@gmail.com" },
   { label: "Phone", value: "+880 1732077391", icon: FaPhoneAlt, href: "tel:+8801732077391" },
-  { label: "Location", value: ",Dhaka, Bangladesh", icon: FaMapMarkerAlt },
+  { label: "Location", value: "Khilkhet,Namapara,Dhaka, Bangladesh", icon: FaMapMarkerAlt },
 ];
 
 function Contact() {
