@@ -7,12 +7,14 @@ import Education from './pages/Education.jsx';
 import Home from './pages/Home.jsx';
 import Projects from './pages/Projects.jsx';
 import Skills from './pages/Skills.jsx';
+import Footer from './components/Footer.jsx';
 
 const App = () => {
   const [isLight, setIsLight] = useState(false);
 
   return (
     <div
+      id="top"
       className={`min-h-screen min-w-[320px] font-sans ${
         isLight
           ? 'bg-slate-50 text-slate-900'
@@ -34,6 +36,7 @@ const App = () => {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
+      <Footer />
     </div>
   );
 };

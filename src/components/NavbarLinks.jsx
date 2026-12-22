@@ -1,4 +1,4 @@
-import { NavLink } from "react-router";
+import { NavLink, useLocation } from "react-router";
 import { FaChevronDown, FaHome, FaTimes } from "react-icons/fa";
 import SocialLinks from "./SocialLinks.jsx";
 
@@ -12,15 +12,20 @@ const navigationItems = [
 ];
 
 function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
+  const { pathname } = useLocation();
+  const currentPath = pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
+
   return (
     <>
       <nav
         className="ml-2 flex min-w-0 flex-1 items-center justify-center gap-1 max-[950px]:hidden"
         aria-label="Main navigation"
       >
-        {navigationItems.map(({ label, to, icon: Icon }) => (
+        {navigationItems.map(({ label, to, icon: Icon }) => {
+          const isActive = currentPath === to;
+          return (
           <NavLink
-            className={({ isActive }) =>
+            className={() =>
               `inline-flex min-h-12 shrink-0 items-center justify-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-2.5 ${
                 isActive
                   ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
@@ -32,6 +37,7 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
             to={to}
             end={to === "/"}
             key={label}
+            aria-current={isActive ? "page" : undefined}
           >
             {Icon && <Icon aria-hidden="true" className="text-[15px]" />}
             <span>{label}</span>
@@ -40,7 +46,8 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
               className="text-[9px] text-slate-400"
             />
           </NavLink>
-        ))}
+          );
+        })}
       </nav>
 
       {menuOpen && (
@@ -77,9 +84,11 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
               className="mt-6 flex flex-col gap-2"
               aria-label="Side navigation"
             >
-              {navigationItems.map(({ label, to, icon: Icon }) => (
+              {navigationItems.map(({ label, to, icon: Icon }) => {
+                const isActive = currentPath === to;
+                return (
                 <NavLink
-                  className={({ isActive }) =>
+                  className={() =>
                     `flex min-h-12 items-center gap-3 rounded-xl px-4 text-sm font-medium no-underline transition-colors ${
                       isActive
                         ? "bg-violet-100 text-violet-800"
@@ -90,11 +99,13 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
                   end={to === "/"}
                   key={label}
                   onClick={onNavigate}
+                  aria-current={isActive ? "page" : undefined}
                 >
                   {Icon && <Icon aria-hidden="true" className="text-base" />}
                   <span>{label}</span>
                 </NavLink>
-              ))}
+                );
+              })}
             </nav>
             <SocialLinks
               isLight={isLight}
