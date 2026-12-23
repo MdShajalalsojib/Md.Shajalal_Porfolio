@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaBriefcase, FaExternalLinkAlt, FaGlobe, FaLock, FaUser } from "react-icons/fa";
+import { FaBriefcase, FaExternalLinkAlt, FaGlobe, FaGithub, FaLock, FaUser } from "react-icons/fa";
 
 const projects = [
   {
@@ -56,6 +56,17 @@ const projects = [
     preview: "weather",
     previewLabel: "Weather Dashboard",
   },
+  {
+    title: "Professional Electrician Booking",
+    category: "Personal",
+    description: "A web project for booking professional electrician services.",
+    technologies: ["React", "JavaScript", "Tailwind CSS", "HTML", "CSS"],
+    role: "Personal Project",
+    preview: "tasks",
+    previewLabel: "Electrician Booking",
+    githubUrl: "https://github.com/MdShajalalsojib/Professional-Electrician-Booking",
+    liveUrl: "https://professional-electrician-booking.vercel.app/",
+  },
 ];
 
 const filters = [
@@ -64,11 +75,13 @@ const filters = [
   { name: "Personal", icon: FaUser },
 ];
 
-function ProjectPreview({ type, label }) {
+function ProjectPreview({ type, label, image, isPrivate }) {
   const isPersonal = ["portfolio", "tasks", "weather"].includes(type);
   return (
     <div className={`project-preview project-preview--${type}`} aria-label={`${label} website preview`}>
-      <div className="project-browser">
+      {image ? (
+        <img className="absolute inset-0 h-full w-full object-cover object-top" src={image} alt={`${label} website screenshot`} />
+      ) : <div className="project-browser">
         <div className="project-browser-bar"><span /><span /><span /><i> {label.toLowerCase().replaceAll(" ", "-")}.com</i></div>
         <div className="project-site">
           <div className="project-site-nav"><b>{type === "clinic" ? "✚ WHITE CROSS" : type === "casa" ? "⌂ CASA VIVA" : type === "tasks" ? "✓ TASKFLOW" : type === "weather" ? "☼ WEATHER" : type === "portfolio" ? "✦ SHAJALAL" : "◈ ASIA LMS"}</b><span>Home　 About　 Services　 Contact</span><small>Sign in</small></div>
@@ -78,8 +91,8 @@ function ProjectPreview({ type, label }) {
           </div>
           <div className="project-site-bottom"><i /><i /><i /></div>
         </div>
-      </div>
-      <span className="absolute bottom-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-amber-500 px-3 py-1 text-xs font-semibold text-white"><FaLock aria-hidden="true" /> Private</span>
+      </div>}
+      {isPrivate && <span className="absolute bottom-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-amber-500 px-3 py-1 text-xs font-semibold text-white"><FaLock aria-hidden="true" /> Private</span>}
       <span className={`absolute right-4 top-4 rounded-full bg-slate-950/70 px-3 py-1.5 text-sm font-semibold ${isPersonal ? "text-violet-300" : "text-blue-400"}`}><FaBriefcase className="mr-1 inline" aria-hidden="true" />{isPersonal ? "Personal" : "Office"}</span>
     </div>
   );
@@ -88,7 +101,7 @@ function ProjectPreview({ type, label }) {
 function ProjectCard({ project }) {
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-700/50 bg-[#0c1422] transition duration-200 hover:-translate-y-1 hover:border-indigo-500/40">
-      <ProjectPreview type={project.preview} label={project.previewLabel} />
+      <ProjectPreview type={project.preview} label={project.previewLabel} image={project.previewImage} isPrivate={!project.githubUrl} />
       <div className="p-6">
         <h2 className="text-2xl font-bold text-slate-100">{project.title}</h2>
         <p className="mt-3 min-h-[72px] text-base leading-6 text-slate-400">{project.description}</p>
@@ -97,9 +110,17 @@ function ProjectCard({ project }) {
           {project.technologies.length > 3 && <span className="rounded-md bg-[#111b2b] px-2">+{project.technologies.length - 3}</span>}
         </div>
         <p className="mt-4 inline-flex rounded-lg bg-blue-500/10 px-3 py-1.5 text-sm text-blue-300"><FaUser className="mr-2 mt-0.5" aria-hidden="true" />{project.role}</p>
-        <div className="mt-5 flex items-center justify-between border-t border-slate-700/50 pt-4">
-          <span className="inline-flex items-center gap-2 font-semibold text-blue-400"><FaGlobe aria-hidden="true" /> Project details</span>
-          <span className="inline-flex items-center gap-2 font-semibold text-slate-200"><FaExternalLinkAlt aria-hidden="true" /> Private</span>
+        <div className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-700/50 pt-4">
+          {project.githubUrl ? (
+            <a className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-slate-800/70 px-3 text-sm font-semibold text-slate-200 transition hover:bg-slate-700" href={project.githubUrl} target="_blank" rel="noreferrer"><FaGithub aria-hidden="true" /> GitHub code <FaExternalLinkAlt className="text-[10px]" aria-hidden="true" /></a>
+          ) : (
+            <span className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-slate-800/40 px-3 text-sm font-medium text-slate-500"><FaGithub aria-hidden="true" /> Code private</span>
+          )}
+          {project.liveUrl ? (
+            <a className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-blue-600/15 px-3 text-sm font-semibold text-blue-300 transition hover:bg-blue-600 hover:text-white" href={project.liveUrl} target="_blank" rel="noreferrer"><FaGlobe aria-hidden="true" /> Live demo <FaExternalLinkAlt className="text-[10px]" aria-hidden="true" /></a>
+          ) : (
+            <span className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-slate-800/40 px-3 text-sm font-medium text-slate-500"><FaGlobe aria-hidden="true" /> No live link</span>
+          )}
         </div>
       </div>
     </article>

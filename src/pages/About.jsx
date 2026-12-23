@@ -3,7 +3,7 @@ import { FaArrowDown, FaCode, FaGraduationCap, FaMapMarkerAlt } from 'react-icon
 const highlights = [
   { label: 'Focus', value: 'Full-stack development', icon: FaCode },
   { label: 'Studies', value: 'Computer Science & Engineering', icon: FaGraduationCap },
-  { label: 'Based in', value: 'Dhaka, Bangladesh', icon: FaMapMarkerAlt },
+  { label: 'Based in', value: 'Namapara, Khilkhet, Dhaka, Bangladesh', icon: FaMapMarkerAlt },
 ];
 
 function About() {
@@ -42,15 +42,16 @@ function About() {
           <div className="space-y-5 px-5 py-6 font-mono text-[13px] leading-6 sm:px-7 sm:py-7 sm:text-sm">
             <div>
               <p className="mb-1 text-emerald-300"><span className="text-cyan-300">$</span> whoami</p>
-              <p className="pl-4 text-slate-200">Md. Shajalal · CSE student</p>
+              <p className="pl-4 text-slate-200">Md Shajalal - Full Stack Developer @ NextTech Limited
+BSc in CSE, Green University of Bangladesh</p>
             </div>
             <div>
               <p className="mb-1 text-emerald-300"><span className="text-cyan-300">$</span> currently-learning</p>
-              <p className="pl-4 text-slate-300">React · Node.js · AI / ML</p>
+              <p className="pl-4 text-slate-300">React.js • Next.js • Python • Java • Node.js • Tailwind</p>
             </div>
             <div>
               <p className="mb-1 text-emerald-300"><span className="text-cyan-300">$</span> location</p>
-              <p className="pl-4 text-slate-300">Dhaka, Bangladesh</p>
+              <p className="pl-4 text-slate-300">Namapara, Khilkhet,Dhaka, Bangladesh</p>
             </div>
             <div className="flex items-center gap-2 border-t border-slate-700/60 pt-4">
               <span className="text-cyan-300">$</span><span className="h-4 w-px animate-pulse bg-cyan-300" aria-hidden="true" />

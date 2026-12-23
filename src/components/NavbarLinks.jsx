@@ -8,6 +8,9 @@ const navigationItems = [
   { label: "Skills", to: "/skills" },
   { label: "Projects", to: "/projects" },
   { label: "Education", to: "/education" },
+  { label: "Experience", to: "/experience" },
+  { label: "Coding", to: "/coding" },
+  { label: "Services", to: "/services" },
   { label: "Contact", to: "/contact" },
 ];
 
@@ -18,7 +21,7 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
   return (
     <>
       <nav
-        className="ml-2 flex min-w-0 flex-1 items-center justify-center gap-1 max-[950px]:hidden"
+        className="ml-1 flex min-w-0 flex-1 items-center justify-center gap-0 max-[950px]:hidden"
         aria-label="Main navigation"
       >
         {navigationItems.map(({ label, to, icon: Icon }) => {
@@ -26,7 +29,7 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
           return (
           <NavLink
             className={() =>
-              `inline-flex min-h-12 shrink-0 items-center justify-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-2.5 ${
+              `inline-flex min-h-12 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-1.5 ${
                 isActive
                   ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
                   : isLight

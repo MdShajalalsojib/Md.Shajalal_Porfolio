@@ -8,6 +8,9 @@ import Home from './pages/Home.jsx';
 import Projects from './pages/Projects.jsx';
 import Skills from './pages/Skills.jsx';
 import Footer from './components/Footer.jsx';
+import Experience from './pages/Experience.jsx';
+import Coding from './pages/Coding.jsx';
+import Services from './pages/Services.jsx';
 
 const App = () => {
   const [isLight, setIsLight] = useState(false);
@@ -32,6 +35,9 @@ const App = () => {
           <Route path="/skills" element={<Skills />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/education" element={<Education />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/coding" element={<Coding />} />
+          <Route path="/services" element={<Services />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<Home />} />
         </Routes>
