@@ -1,15 +1,15 @@
 import {
   FaGithub,
+  FaFacebookF,
   FaLinkedinIn,
   FaMoon,
   FaSun,
-  FaYoutube,
 } from "react-icons/fa";
 
 const socialLinks = [
-  { label: "GitHub", href: "https://github.com/", icon: FaGithub },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", icon: FaLinkedinIn },
-  { label: "YouTube", href: "https://www.youtube.com/", icon: FaYoutube },
+  { label: "GitHub", href: "https://github.com/MdShajalalsojib", icon: FaGithub },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/md-shajalal-sojib-7b2b2b2b/", icon: FaLinkedinIn },
+  { label: "Facebook", href: "https://www.facebook.com/share/1R6qFuSLuB/", icon: FaFacebookF },
 ];
 
 function SocialLinks({ isLight, onToggleTheme, className = "" }) {
