@@ -1,6 +1,6 @@
 # Md. Shajalal — Portfolio
 
-[![Professional Electrician Booking project preview](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fprofessional-electrician-booking.vercel.app/?w=1200)](https://professional-electrician-booking.vercel.app/)
+ 
 
 A responsive personal portfolio built with React and Vite. It presents my background, skills, education, project work, coding profiles, and services, with navigation between dedicated pages and a theme toggle.
 
