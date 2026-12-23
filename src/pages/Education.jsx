@@ -35,7 +35,10 @@ function SchoolCard({ level, title, color, detail, certificateUrl }) {
           </h2>
           <p className="mt-2 text-slate-400">Science</p>
           <p className="mt-4 flex items-center gap-2 text-sm text-slate-400">
-            <FaCalendarAlt className="h-4 w-4 text-blue-500" aria-hidden="true" />
+            <FaCalendarAlt
+              className="h-4 w-4 text-blue-500"
+              aria-hidden="true"
+            />
             {detail}
           </p>
           <a
@@ -93,7 +96,10 @@ function Education() {
               </div>
             </div>
             <div className="mt-5 flex items-center gap-3 text-slate-200">
-              <FaCalendarAlt className="h-5 w-5 text-blue-500" aria-hidden="true" />
+              <FaCalendarAlt
+                className="h-5 w-5 text-blue-500"
+                aria-hidden="true"
+              />
               Dec, 2022 - Jan 2027
             </div>
             <div className="mt-4 flex items-center gap-3 font-semibold text-slate-100">
@@ -111,7 +117,10 @@ function Education() {
                 "3rd Position - Intra University Programming Contest 2023",
               ].map((item) => (
                 <li key={item} className="flex min-w-0 items-start gap-2">
-                  <FaCheckCircle className="mt-0.5 h-5 w-5 shrink-0 text-emerald-500" aria-hidden="true" />
+                  <FaCheckCircle
+                    className="mt-0.5 h-5 w-5 shrink-0 text-emerald-500"
+                    aria-hidden="true"
+                  />
                   <span className="min-w-0">{item}</span>
                 </li>
               ))}
@@ -131,7 +140,12 @@ function Education() {
                 <div key={course}>
                   <p className="text-base text-slate-100">{course}</p>
                   <p className="mt-1.5 text-sm text-blue-500">
-                    Grade: {["A", "B+", "A", "A-", "B+", "A", "B+", "A","A+","A+"][index]}
+                    Grade:{" "}
+                    {
+                      ["A", "B+", "A", "A-", "B+", "A", "B+", "A", "A+", "A+"][
+                        index
+                      ]
+                    }
                   </p>
                 </div>
               ))}

@@ -52,22 +52,33 @@ function Banner() {
       <div className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,rgba(2,15,36,.91)_0%,rgba(2,20,43,.84)_40%,rgba(1,31,54,.34)_69%,rgba(3,31,59,.06)_100%)]" />
       <div className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(0deg,rgba(2,15,34,.35),transparent_28%,transparent_72%,rgba(2,15,34,.12))]" />
       <div className="pointer-events-none absolute bottom-[-145px] right-[-65px] z-[2] h-72 w-[58%] -rotate-[24deg] border-t-[22px] border-lime-400/90 shadow-[0_-8px_35px_rgba(46,255,79,.45)] sm:bottom-[-170px] sm:h-80" />
-       
 
       <div className="relative z-[5] mx-auto grid min-h-[570px] w-full max-w-[1600px] grid-cols-1 items-center px-6 pb-9 pt-7 sm:min-h-[630px] sm:px-10 lg:min-h-[min(680px,calc(100vh-80px))] lg:grid-cols-[1.12fr_.88fr] lg:px-14 xl:px-20">
         <div className="relative z-10 max-w-[850px] pb-4 lg:py-5">
-
-          <div className="mb-2 flex min-h-12 items-center gap-3 sm:min-h-14" aria-live="polite" aria-atomic="true">
+          <div
+            className="mb-2 flex min-h-12 items-center gap-3 sm:min-h-14"
+            aria-live="polite"
+            aria-atomic="true"
+          >
             <span className="hidden h-px w-8 bg-lime-400/80 sm:block" />
-            <span key={terms[activeTerm]} className="animate-[term-pop_.38s_ease-out] text-xl font-semibold tracking-wide text-lime-300 sm:text-2xl lg:text-[28px]">{terms[activeTerm]}</span>
+            <span
+              key={terms[activeTerm]}
+              className="animate-[term-pop_.38s_ease-out] text-xl font-semibold tracking-wide text-lime-300 sm:text-2xl lg:text-[28px]"
+            >
+              {terms[activeTerm]}
+            </span>
             <span className="h-px w-12 bg-gradient-to-r from-lime-400/80 to-transparent sm:w-20" />
           </div>
-          <h1 id="banner-title" className="mt-1 text-[clamp(2.4rem,5.2vw,4.7rem)] font-black leading-[1.04] tracking-[-.045em]">
-            <span className="relative inline-block pb-2 text-white drop-shadow-[0_3px_12px_rgba(0,0,0,.42)] after:absolute after:bottom-0 after:left-0 after:h-1 after:w-[72%] after:rounded-full after:bg-gradient-to-r after:from-lime-300 after:to-emerald-400 after:shadow-[0_0_12px_rgba(74,255,117,.55)]">Md. Shajalal</span>
+          <h1
+            id="banner-title"
+            className="mt-1 text-[clamp(2.4rem,5.2vw,4.7rem)] font-black leading-[1.04] tracking-[-.045em]"
+          >
+            <span className="relative inline-block pb-2 text-white drop-shadow-[0_3px_12px_rgba(0,0,0,.42)] after:absolute after:bottom-0 after:left-0 after:h-1 after:w-[72%] after:rounded-full after:bg-gradient-to-r after:from-lime-300 after:to-emerald-400 after:shadow-[0_0_12px_rgba(74,255,117,.55)]">
+              Md. Shajalal
+            </span>
           </h1>
           <p className="mt-4 text-xl font-medium leading-tight sm:text-2xl lg:text-[32px]">
             Computer Science Engineering{" "}
-             
           </p>
           <p className="mt-4 max-w-[720px] border-l-[5px] border-lime-400 py-1 pl-4 text-left text-base leading-[1.45] text-slate-100 sm:mt-5 sm:pl-5 sm:text-lg lg:text-[18px]">
             I’m a passionate CSE student at Green University of Bangladesh,
@@ -136,11 +147,9 @@ function Banner() {
               <p className="min-w-0 break-all text-xs leading-tight sm:text-sm">
                 mdshahjalalsojib@gmail.com
                 <br />
-                 
               </p>
             </a>
           </div>
-          
         </div>
 
         <div className="pointer-events-none absolute bottom-0 right-[-4%] z-0 hidden h-[96%] w-[54%] items-end justify-center lg:flex">

@@ -6,7 +6,15 @@ const categories = [
         <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14" />
       </>
     ),
-    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "JavaScript (ES6+)","HTML5", "CSS3"],
+    skills: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+    ],
   },
   {
     title: "Backend",
@@ -17,7 +25,14 @@ const categories = [
         <path d="M7 7h.01M7 17h.01" />
       </>
     ),
-    skills: ["Node.js", "Python", "Java", "Express.js", "REST APIs","Firebase"],
+    skills: [
+      "Node.js",
+      "Python",
+      "Java",
+      "Express.js",
+      "REST APIs",
+      "Firebase",
+    ],
   },
   {
     title: "Tools & Others",
@@ -28,7 +43,15 @@ const categories = [
         <path d="m5 5 5 5m-3-7 5 5" />
       </>
     ),
-    skills: ["Git", "GitHub", "VS Code", "Figma", "Postman", "MongoDB","MySQL"],
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Figma",
+      "Postman",
+      "MongoDB",
+      "MySQL",
+    ],
   },
 ];
 
@@ -83,7 +106,8 @@ function Skills() {
         </div>
         <div className="h-1 w-24 rounded-full bg-gradient-to-r from-blue-500 to-indigo-500" />
         <p className="max-w-2xl text-base leading-7 text-slate-400 sm:text-lg">
-          Technologies and tools I work with to build scalable, modern applications.
+          Technologies and tools I work with to build scalable, modern
+          applications.
         </p>
       </header>
 

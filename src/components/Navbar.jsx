@@ -1,14 +1,14 @@
-import { useState } from 'react';
+import { useState } from "react";
 import {
   FaArrowRight,
   FaBars,
   FaCheckCircle,
   FaTimes,
   FaWhatsapp,
-} from 'react-icons/fa';
-import { Link } from 'react-router';
-import NavbarLinks from './NavbarLinks.jsx';
-import SocialLinks from './SocialLinks.jsx';
+} from "react-icons/fa";
+import { Link } from "react-router";
+import NavbarLinks from "./NavbarLinks.jsx";
+import SocialLinks from "./SocialLinks.jsx";
 
 function Navbar({ isLight, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -20,20 +20,20 @@ function Navbar({ isLight, onToggleTheme }) {
   return (
     <header
       className={`sticky top-0 z-30 px-3 pt-2 backdrop-blur-xl max-[560px]:px-2 max-[560px]:pt-1 ${
-        isLight ? 'bg-slate-100/85' : 'bg-[#050b23]/85'
+        isLight ? "bg-slate-100/85" : "bg-[#050b23]/85"
       }`}
     >
       <nav
         className={`relative mx-auto flex min-h-[80px] w-full max-w-[1500px] items-center rounded-[20px] border px-6 shadow-[0_0_12px_rgba(70,102,255,0.5),0_10px_36px_rgba(3,8,35,0.42),0_0_32px_rgba(101,39,255,0.24),inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-2xl transition-colors duration-300 max-[950px]:min-h-[72px] max-[800px]:px-4 max-[560px]:min-h-[60px] max-[560px]:rounded-[15px] max-[560px]:px-3 ${
           isLight
-            ? 'border-indigo-300/80 bg-gradient-to-r from-white/95 via-slate-50/95 to-indigo-50/95'
-            : 'border-indigo-300/80 bg-[linear-gradient(110deg,#071431_0%,#12103d_52%,#06132e_100%)]'
+            ? "border-indigo-300/80 bg-gradient-to-r from-white/95 via-slate-50/95 to-indigo-50/95"
+            : "border-indigo-300/80 bg-[linear-gradient(110deg,#071431_0%,#12103d_52%,#06132e_100%)]"
         }`}
         aria-label="Main navigation"
       >
         <Link
           className={`flex shrink-0 items-center gap-3 no-underline max-[560px]:gap-2 ${
-            isLight ? 'text-slate-900' : 'text-white'
+            isLight ? "text-slate-900" : "text-white"
           }`}
           to="/"
           onClick={closeMenu}
@@ -56,7 +56,7 @@ function Navbar({ isLight, onToggleTheme }) {
             </span>
             <span
               className={`whitespace-nowrap text-[11px] max-[560px]:text-[10px] ${
-                isLight ? 'text-slate-600' : 'text-slate-300'
+                isLight ? "text-slate-600" : "text-slate-300"
               }`}
             >
               CSE Student, GUB
@@ -104,16 +104,22 @@ function Navbar({ isLight, onToggleTheme }) {
         <button
           className={`ml-4 hidden h-20 w-20 shrink-0 place-items-center rounded-full border text-2xl shadow-[0_0_14px_rgba(96,48,255,0.4)] transition-all duration-200 max-[950px]:ml-3 max-[950px]:grid max-[950px]:h-16 max-[950px]:w-16 max-[560px]:ml-2 max-[560px]:h-9 max-[560px]:w-9 max-[560px]:text-base ${
             isLight
-              ? 'border-indigo-300 bg-white text-slate-800 hover:border-cyan-500 hover:text-indigo-700'
-              : 'border-indigo-500 bg-indigo-950/60 text-white hover:border-cyan-300 hover:text-cyan-200'
+              ? "border-indigo-300 bg-white text-slate-800 hover:border-cyan-500 hover:text-indigo-700"
+              : "border-indigo-500 bg-indigo-950/60 text-white hover:border-cyan-300 hover:text-cyan-200"
           }`}
           type="button"
-          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-label={
+            menuOpen ? "Close navigation menu" : "Open navigation menu"
+          }
           aria-expanded={menuOpen}
           aria-controls="side-navigation"
           onClick={() => setMenuOpen((isOpen) => !isOpen)}
         >
-          {menuOpen ? <FaTimes aria-hidden="true" /> : <FaBars aria-hidden="true" />}
+          {menuOpen ? (
+            <FaTimes aria-hidden="true" />
+          ) : (
+            <FaBars aria-hidden="true" />
+          )}
         </button>
       </nav>
     </header>

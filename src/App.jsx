@@ -1,16 +1,16 @@
-import { Route, Routes } from 'react-router';
-import { useState } from 'react';
-import Navbar from './components/Navbar.jsx';
-import About from './pages/About.jsx';
-import Contact from './pages/Contact.jsx';
-import Education from './pages/Education.jsx';
-import Home from './pages/Home.jsx';
-import Projects from './pages/Projects.jsx';
-import Skills from './pages/Skills.jsx';
-import Footer from './components/Footer.jsx';
-import Experience from './pages/Experience.jsx';
-import Coding from './pages/Coding.jsx';
-import Services from './pages/Services.jsx';
+import { Route, Routes } from "react-router";
+import { useState } from "react";
+import Navbar from "./components/Navbar.jsx";
+import About from "./pages/About.jsx";
+import Contact from "./pages/Contact.jsx";
+import Education from "./pages/Education.jsx";
+import Home from "./pages/Home.jsx";
+import Projects from "./pages/Projects.jsx";
+import Skills from "./pages/Skills.jsx";
+import Footer from "./components/Footer.jsx";
+import Experience from "./pages/Experience.jsx";
+import Coding from "./pages/Coding.jsx";
+import Services from "./pages/Services.jsx";
 
 const App = () => {
   const [isLight, setIsLight] = useState(false);
@@ -19,9 +19,7 @@ const App = () => {
     <div
       id="top"
       className={`min-h-screen min-w-[320px] font-sans ${
-        isLight
-          ? 'bg-slate-50 text-slate-900'
-          : 'bg-[#050b23] text-[#f5f7ff]'
+        isLight ? "bg-slate-50 text-slate-900" : "bg-[#050b23] text-[#f5f7ff]"
       }`}
     >
       <Navbar

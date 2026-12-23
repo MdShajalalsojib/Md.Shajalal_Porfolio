@@ -16,7 +16,8 @@ const navigationItems = [
 
 function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
   const { pathname } = useLocation();
-  const currentPath = pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
+  const currentPath =
+    pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
 
   return (
     <>
@@ -27,28 +28,28 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
         {navigationItems.map(({ label, to, icon: Icon }) => {
           const isActive = currentPath === to;
           return (
-          <NavLink
-            className={() =>
-              `inline-flex min-h-12 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-1.5 ${
-                isActive
-                  ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
-                  : isLight
-                    ? "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
-                    : "text-slate-100 hover:bg-white/10 hover:text-white"
-              }`
-            }
-            to={to}
-            end={to === "/"}
-            key={label}
-            aria-current={isActive ? "page" : undefined}
-          >
-            {Icon && <Icon aria-hidden="true" className="text-[15px]" />}
-            <span>{label}</span>
-            <FaChevronDown
-              aria-hidden="true"
-              className="text-[9px] text-slate-400"
-            />
-          </NavLink>
+            <NavLink
+              className={() =>
+                `inline-flex min-h-12 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-1.5 ${
+                  isActive
+                    ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
+                    : isLight
+                      ? "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
+                      : "text-slate-100 hover:bg-white/10 hover:text-white"
+                }`
+              }
+              to={to}
+              end={to === "/"}
+              key={label}
+              aria-current={isActive ? "page" : undefined}
+            >
+              {Icon && <Icon aria-hidden="true" className="text-[15px]" />}
+              <span>{label}</span>
+              <FaChevronDown
+                aria-hidden="true"
+                className="text-[9px] text-slate-400"
+              />
+            </NavLink>
           );
         })}
       </nav>
@@ -90,23 +91,23 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
               {navigationItems.map(({ label, to, icon: Icon }) => {
                 const isActive = currentPath === to;
                 return (
-                <NavLink
-                  className={() =>
-                    `flex min-h-12 items-center gap-3 rounded-xl px-4 text-sm font-medium no-underline transition-colors ${
-                      isActive
-                        ? "bg-violet-100 text-violet-800"
-                        : "text-slate-700 hover:bg-slate-100"
-                    }`
-                  }
-                  to={to}
-                  end={to === "/"}
-                  key={label}
-                  onClick={onNavigate}
-                  aria-current={isActive ? "page" : undefined}
-                >
-                  {Icon && <Icon aria-hidden="true" className="text-base" />}
-                  <span>{label}</span>
-                </NavLink>
+                  <NavLink
+                    className={() =>
+                      `flex min-h-12 items-center gap-3 rounded-xl px-4 text-sm font-medium no-underline transition-colors ${
+                        isActive
+                          ? "bg-violet-100 text-violet-800"
+                          : "text-slate-700 hover:bg-slate-100"
+                      }`
+                    }
+                    to={to}
+                    end={to === "/"}
+                    key={label}
+                    onClick={onNavigate}
+                    aria-current={isActive ? "page" : undefined}
+                  >
+                    {Icon && <Icon aria-hidden="true" className="text-base" />}
+                    <span>{label}</span>
+                  </NavLink>
                 );
               })}
             </nav>
