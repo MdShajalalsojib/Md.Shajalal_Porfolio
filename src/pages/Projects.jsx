@@ -7,75 +7,27 @@ import {
   FaLock,
   FaUser,
 } from "react-icons/fa";
+import appStorePreview from "../assets/appstore-preview.png";
+import nextTechPreview from "../assets/nexttech-preview.png";
+import electricianBookingPreview from "../assets/electrician-booking-preview.png";
+import agricultureInfoPreview from "../assets/agriculture-info-preview.png";
+import portfolioPreview from "../assets/portfolio-preview.png";
+import libraryHubPreview from "../assets/library-hub-preview.png";
+import hospitalPreview from "../assets/hospital-management-preview.png";
+ 
 
 const projects = [
   {
-    title: "Asia LMS",
+    title: "NextTech Limited",
     category: "Office",
     description:
-      "Learning management system with course discovery, learning paths, and tools for students and mentors.",
-    technologies: ["React", "Node.js", "MongoDB", "Express.js"],
-    role: "Frontend Developer & Contributor",
-    preview: "lms",
-    previewLabel: "Asia LMS",
-  },
-  {
-    title: "Casa Viva",
-    category: "Office",
-    description:
-      "Real estate platform for property listings, rentals, and helping people find their next home.",
-    technologies: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
-    role: "Frontend Developer & Contributor",
-    preview: "casa",
-    previewLabel: "Casa Viva",
-  },
-  {
-    title: "White Cross Clinic",
-    category: "Office",
-    description:
-      "Healthcare platform for clinic services, test details, patient appointments, and doctor information.",
-    technologies: [
-      "Next.js",
-      "Express.js",
-      "MongoDB",
-      "Node.js",
-      "Tailwind CSS",
-      "REST API",
-      "JavaScript",
-    ],
-    role: "Backend Developer & Frontend Contributor",
-    preview: "clinic",
-    previewLabel: "White Cross Clinic",
-  },
-  {
-    title: "Portfolio Website",
-    category: "Personal",
-    description:
-      "A responsive portfolio to introduce my work, share my skills, and make it easy to get in touch.",
-    technologies: ["React", "Tailwind CSS", "JavaScript"],
-    role: "Designer & Developer",
-    preview: "portfolio",
-    previewLabel: "My Portfolio",
-  },
-  {
-    title: "Task Manager",
-    category: "Personal",
-    description:
-      "A focused task tracking app for organizing daily work, setting priorities, and keeping progress visible.",
-    technologies: ["React", "Node.js", "MongoDB", "Express.js"],
-    role: "Full-Stack Developer",
-    preview: "tasks",
-    previewLabel: "Task Manager",
-  },
-  {
-    title: "Weather Dashboard",
-    category: "Personal",
-    description:
-      "A simple weather dashboard for checking current conditions and forecasts for saved locations.",
-    technologies: ["React", "REST API", "CSS"],
-    role: "Frontend Developer",
-    preview: "weather",
-    previewLabel: "Weather Dashboard",
+      "Currently underway: creating a website for NextTech Limited.",
+    technologies: ["HTML", "CSS", "PHP", "JavaScript", "MySQL"],
+    role: "Office Project",
+    preview: "nexttech",
+    previewLabel: "NextTech Limited",
+    previewImage: nextTechPreview,
+    liveUrl: "https://nexttechproto.netlify.app/",
   },
   {
     title: "Professional Electrician Booking",
@@ -84,11 +36,82 @@ const projects = [
     technologies: ["React", "JavaScript", "Tailwind CSS", "HTML", "CSS"],
     role: "Personal Project",
     preview: "tasks",
-    previewLabel: "Electrician Booking",
+    previewLabel: "Professional Electrician Booking",
+    previewImage: electricianBookingPreview,
     githubUrl:
       "https://github.com/MdShajalalsojib/Professional-Electrician-Booking",
     liveUrl: "https://professional-electrician-booking.vercel.app/",
   },
+  {
+    title: "Portfolio Website",
+    category: "Personal",
+    description:
+      "A responsive personal website created to showcase technical skills, featured projects, and academic achievements. Designed with a clean layout to make it easy for recruiters and collaborators to connect.",
+    technologies: ["React", "Tailwind CSS", "JavaScript"," HTML", "CSS"],
+    role: "Frontend Developer",
+    preview: "portfolio",
+    previewLabel: "My Portfolio",
+    previewImage: portfolioPreview,
+     githubUrl:"https://github.com/MdShajalalsojib/Md.Shajalal_Porfolio",
+    liveUrl: "https://mdshajalal.netlify.app/",
+  },
+  {
+    title: "Agriculture-Information-Service",
+    category: "Personal",
+    description:"An all-in-one Agriculture Information Service built with PHP, HTML, CSS, and JavaScript to connect users with vital crop and farming information.",
+    technologies: ["JavaScript", "PHP", "MySQL", "HTML", "CSS"],
+    role: "Full-Stack Developer",
+    preview: "tasks",
+    previewLabel: "Agriculture Information Service",
+    previewImage: agricultureInfoPreview,
+    githubUrl:"https://github.com/MdShajalalsojib/Agriculture-Information-Service_088",
+     
+  },
+   {
+    title: "AppStore",
+    category: "Personal",
+    description:
+      "AppStore is a modern web application marketplace designed to help users discover, browse, and explore mobile and web applications across key everyday categories.",
+    technologies: ["React", "JavaScript", "Firebase", "Tailwind CSS", "HTML", "CSS"],
+    role: "Frontend Developer",
+    preview: "weather",
+    previewLabel: "AppStore",
+    previewImage: appStorePreview,
+     githubUrl:"https://github.com/MdShajalalsojib/Category_Lavender_Apps",
+    liveUrl: "https://category-lavender-apps-zjx6-nine.vercel.app/",
+  },
+  
+  {
+    title: "Hospital Management System",
+    category: "Personal",
+    description:
+      "A web-based platform for managing patient records, doctor schedules, appointments, and billing.",
+    technologies: ["JavaScript", "HTML", "CSS"],
+    role: "Frontend Developer ",
+    preview: "hospital",
+    previewLabel: "MediCare Hospital",
+    previewImage: hospitalPreview,
+    githubUrl:"https://github.com/MdShajalalsojib/Project/tree/main/Hospital_Management_System",
+    liveUrl: "https://splendid-daffodil-453fd5.netlify.app/"
+  },
+   {
+    title: "Library Hub",
+    category: "Personal",
+    description:
+      "Library Hub lets users quickly search and browse books across five categories (Programming, Web Development, Novel, Science, History) with live counts",
+    technologies: [ "JavaScript"," HTML", "CSS", "JSON"],
+    role: "Frontend Developer",
+    preview: "portfolio",
+    previewLabel: "My Portfolio",
+     previewImage: libraryHubPreview,
+     githubUrl:"https://github.com/MdShajalalsojib/Project/tree/main/Online_Library_system",
+    liveUrl: "https://papaya-buttercream-bbecf2.netlify.app/",
+  },
+   
+   
+   
+  
+   
 ];
 
 const filters = [
@@ -98,7 +121,7 @@ const filters = [
 ];
 
 function ProjectPreview({ type, label, image, isPrivate }) {
-  const isPersonal = ["portfolio", "tasks", "weather"].includes(type);
+  const isPersonal = ["portfolio", "tasks", "weather", "hospital"].includes(type);
   return (
     <div
       className={`project-preview project-preview--${type}`}
@@ -121,7 +144,9 @@ function ProjectPreview({ type, label, image, isPrivate }) {
           <div className="project-site">
             <div className="project-site-nav">
               <b>
-                {type === "clinic"
+                {type === "nexttech"
+                  ? "NEXTTECH LIMITED"
+                  : type === "clinic"
                   ? "✚ WHITE CROSS"
                   : type === "casa"
                     ? "⌂ CASA VIVA"
@@ -139,7 +164,9 @@ function ProjectPreview({ type, label, image, isPrivate }) {
             <div className="project-site-content">
               <div className="project-site-copy">
                 <small>
-                  {type === "clinic"
+                  {type === "nexttech"
+                    ? "WEBSITE IN PROGRESS"
+                    : type === "clinic"
                     ? "YOUR HEALTH, OUR PRIORITY"
                     : type === "casa"
                       ? "FIND YOUR PLACE"
@@ -152,7 +179,9 @@ function ProjectPreview({ type, label, image, isPrivate }) {
                             : "LEARN WITHOUT LIMITS"}
                 </small>
                 <strong>
-                  {type === "clinic"
+                  {type === "nexttech"
+                    ? "Technology for what's next."
+                    : type === "clinic"
                     ? "Care you can count on."
                     : type === "casa"
                       ? "Find a home that feels like you."
@@ -168,7 +197,9 @@ function ProjectPreview({ type, label, image, isPrivate }) {
               </div>
               <div className="project-site-image">
                 <span>
-                  {type === "clinic"
+                  {type === "nexttech"
+                    ? "N"
+                    : type === "clinic"
                     ? "✚"
                     : type === "casa"
                       ? "⌂"
