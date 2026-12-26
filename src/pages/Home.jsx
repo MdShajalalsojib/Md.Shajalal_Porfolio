@@ -11,15 +11,33 @@ import { ServicesSection } from "./Services.jsx";
 function Home() {
   return (
     <div className="-mx-6 -my-10 text-left">
-      <Banner />
-      <About />
-      <Skills />
-      <Projects />
-      <Education />
-      <ExperienceSection compact />
-      <CodingSection compact />
-      <ServicesSection compact />
-      <Contact />
+      <div data-home-nav-section="/">
+        <Banner />
+      </div>
+      <div data-home-nav-section="/about">
+        <About />
+      </div>
+      <div data-home-nav-section="/skills">
+        <Skills />
+      </div>
+      <div data-home-nav-section="/projects">
+        <Projects />
+      </div>
+      <div data-home-nav-section="/education">
+        <Education />
+      </div>
+      <div data-home-nav-section="/experience">
+        <ExperienceSection compact />
+      </div>
+      <div data-home-nav-section="/coding">
+        <CodingSection compact />
+      </div>
+      <div data-home-nav-section="/services">
+        <ServicesSection compact />
+      </div>
+      <div data-home-nav-section="/contact">
+        <Contact />
+      </div>
     </div>
   );
 }

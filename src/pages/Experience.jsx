@@ -7,38 +7,28 @@ import {
 
 const experience = [
   {
-    role: "Frontend Developer & Contributor",
-    project: "Asia LMS",
-    date: "Project contribution",
-    place: "Web application",
+    role: "Web Developer Intern ",
+    project: "NextTech Limited",
+    date: "Nov 2026 - Jan 2027",
+    place: "Dhaka, Bangladesh",
     details: [
       "Contributed to a learning platform for course discovery and learning paths.",
       "Worked with product features for students and mentors.",
     ],
-    skills: ["React", "Node.js", "MongoDB", "Express.js"],
+    skills: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
   },
   {
-    role: "Frontend Developer & Contributor",
-    project: "Casa Viva",
-    date: "Project contribution",
-    place: "Real estate platform",
+    role: "Full Stack Developer",
+    project: "NextTech Limited",
+    date: "Feb 2027 - Present",
+    place: "Dhaka, Bangladesh",
     details: [
       "Contributed to a property discovery and listing experience.",
       "Worked with a responsive React and Tailwind interface.",
     ],
-    skills: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
+    skills: ["React", "Tailwind CSS", "Node.js", "MongoDB", "JavaScript","PHP", "MySQL"],
   },
-  {
-    role: "Backend Developer & Frontend Contributor",
-    project: "White Cross Clinic",
-    date: "Project contribution",
-    place: "Healthcare platform",
-    details: [
-      "Contributed to clinic services, test details, appointments, and doctor information.",
-      "Worked across backend APIs and frontend features.",
-    ],
-    skills: ["Next.js", "Express.js", "MongoDB", "REST API"],
-  },
+  
 ];
 
 export function ExperienceSection({ compact = false }) {

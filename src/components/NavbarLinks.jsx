@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { NavLink, useLocation } from "react-router";
 import { FaChevronDown, FaHome, FaTimes } from "react-icons/fa";
 import SocialLinks from "./SocialLinks.jsx";
@@ -18,6 +19,36 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
   const { pathname } = useLocation();
   const currentPath =
     pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
+  const [homeActivePath, setHomeActivePath] = useState("/");
+
+  useEffect(() => {
+    if (currentPath !== "/") return;
+
+    const updateActiveSection = () => {
+      const activationLine =
+        (document.querySelector("header")?.getBoundingClientRect().height ?? 0) +
+        48;
+      let activePath = "/";
+
+      document.querySelectorAll("[data-home-nav-section]").forEach((section) => {
+        if (section.getBoundingClientRect().top <= activationLine) {
+          activePath = section.dataset.homeNavSection;
+        }
+      });
+
+      setHomeActivePath(activePath);
+    };
+
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+    };
+  }, [currentPath]);
+
+  const activePath = currentPath === "/" ? homeActivePath : currentPath;
 
   return (
     <>
@@ -26,13 +57,13 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
         aria-label="Main navigation"
       >
         {navigationItems.map(({ label, to, icon: Icon }) => {
-          const isActive = currentPath === to;
+          const isActive = activePath === to;
           return (
             <NavLink
               className={() =>
                 `inline-flex min-h-12 shrink-0 items-center justify-center gap-1 rounded-full px-2 text-[13px] font-medium no-underline transition-all duration-200 hover:-translate-y-0.5 max-[1200px]:px-1.5 ${
                   isActive
-                    ? "bg-gradient-to-r from-[#7948ff] via-[#7637ff] to-[#6100ed] text-white shadow-[0_0_18px_rgba(125,68,255,0.56)] ring-1 ring-white/15"
+                    ? `relative rounded-none border-b-2 border-emerald-300 ${isLight ? "text-slate-950" : "text-white"}`
                     : isLight
                       ? "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
                       : "text-slate-100 hover:bg-white/10 hover:text-white"
@@ -89,7 +120,7 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
               aria-label="Side navigation"
             >
               {navigationItems.map(({ label, to, icon: Icon }) => {
-                const isActive = currentPath === to;
+                const isActive = activePath === to;
                 return (
                   <NavLink
                     className={() =>

@@ -12,7 +12,7 @@ const profiles = [
     icon: FaGithub,
     color: "bg-slate-700",
     accent: "bg-slate-600",
-    href: "https://github.com/",
+    href: "https://github.com/MdShajalalsojib",
     stats: [
       ["Focus", "Projects"],
       ["Stack", "Web"],
@@ -24,19 +24,19 @@ const profiles = [
     icon: FaLinkedin,
     color: "bg-blue-600",
     accent: "bg-blue-600",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/md-shahjalal-sojib-327578352?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     stats: [
       ["Focus", "Technology"],
       ["Network", "Professional"],
     ],
   },
   {
-    name: "Codeforces",
+    name: "HackerRank",
     handle: "Competitive programming",
     icon: FaCode,
     color: "bg-red-600",
     accent: "bg-red-600",
-    href: "https://codeforces.com/",
+    href: "https://www.hackerrank.com/profile/shahjalalsojib01",
     stats: [
       ["Focus", "Algorithms"],
       ["Practice", "Problem solving"],
