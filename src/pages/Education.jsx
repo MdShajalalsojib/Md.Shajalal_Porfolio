@@ -58,7 +58,7 @@ function SchoolCard({ level, title, color, detail, certificateUrl }) {
 
 function Education() {
   return (
-    <section className="mx-auto flex max-w-[1340px] flex-col gap-12 py-1 text-left">
+    <section className="mx-auto flex max-w-[1340px] flex-col gap-12 px-4 py-1 text-left sm:px-6">
       <header className="flex flex-col items-center gap-5 text-center">
         <h1 className="text-4xl font-bold tracking-tight text-slate-100 sm:text-5xl">
           Academic <span className="text-indigo-500">Journey</span>

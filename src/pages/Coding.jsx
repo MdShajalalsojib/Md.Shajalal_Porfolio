@@ -47,7 +47,7 @@ const profiles = [
 export function CodingSection({ compact = false }) {
   return (
     <section
-      className={`mx-auto max-w-[1250px] ${compact ? "py-12" : "py-1"} text-left`}
+      className={`mx-auto max-w-[1250px] px-4 sm:px-6 ${compact ? "py-12" : "py-1"} text-left`}
       aria-labelledby={compact ? "home-coding-title" : "coding-title"}
     >
       <header className="mb-12 flex flex-col items-center gap-5 text-center">

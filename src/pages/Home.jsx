@@ -10,7 +10,7 @@ import { ServicesSection } from "./Services.jsx";
 
 function Home() {
   return (
-    <div className="-mx-6 -my-10 text-left">
+    <div className="-mx-4 -my-8 text-left sm:-mx-6 sm:-my-10">
       <div data-home-nav-section="/">
         <Banner />
       </div>

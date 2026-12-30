@@ -12,6 +12,7 @@ import {
 } from "react-icons/fa";
 import { SiMongodb, SiNextdotjs, SiTailwindcss } from "react-icons/si";
 import { Link } from "react-router";
+import shajalalPortrait from "../assets/shajalal-portrait.png";
 
 const technologies = [
   { name: "React", icon: FaReact, color: "text-cyan-300" },
@@ -52,8 +53,8 @@ function Banner() {
         aria-hidden="true"
       />
       <img
-        className="pointer-events-none absolute bottom-0 right-0 z-0 h-[72%] max-w-[52%] object-contain object-bottom opacity-20 sm:opacity-30 lg:hidden"
-        src="https://i.ibb.co.com/F4HfWwhR/Polished-Corporate-Portrait-with-Blue-Gradient-Backdrop-1.png"
+        className="pointer-events-none absolute bottom-0 right-0 z-0 h-[82%] w-[78%] object-contain object-bottom opacity-30 sm:h-[78%] sm:w-[58%] sm:opacity-35 lg:hidden"
+        src={shajalalPortrait}
         alt=""
         aria-hidden="true"
       />
@@ -138,7 +139,7 @@ function Banner() {
         <div className="pointer-events-none absolute bottom-0 right-0 z-0 hidden h-[96%] w-[44%] overflow-hidden lg:block [mask-image:linear-gradient(90deg,transparent_0%,black_14%,black_100%)]">
           <img
             className="h-full max-h-[680px] w-full object-cover object-[center_12%] drop-shadow-[0_12px_24px_rgba(0,0,0,.52)]"
-            src="https://i.ibb.co.com/F4HfWwhR/Polished-Corporate-Portrait-with-Blue-Gradient-Backdrop-1.png"
+            src={shajalalPortrait}
             alt=""
             aria-hidden="true"
           />

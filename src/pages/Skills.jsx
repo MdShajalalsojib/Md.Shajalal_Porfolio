@@ -92,7 +92,7 @@ function SkillCard({ title, icon, skills }) {
 
 function Skills() {
   return (
-    <section className="mx-auto flex max-w-[1340px] flex-col gap-16 py-1 text-left">
+    <section className="mx-auto flex max-w-[1340px] flex-col gap-16 px-4 py-1 text-left sm:px-6">
       <header className="flex flex-col items-center gap-5 text-center">
         <div className="flex items-center gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-indigo-400/20 bg-indigo-500/10 text-indigo-300 [&_svg]:h-6 [&_svg]:w-6 [&_svg]:stroke-current [&_svg]:stroke-[1.8]">

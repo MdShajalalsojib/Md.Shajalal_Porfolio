@@ -34,7 +34,7 @@ const experience = [
 export function ExperienceSection({ compact = false }) {
   return (
     <section
-      className={`mx-auto max-w-[1100px] ${compact ? "py-12" : "py-1"} text-left`}
+      className={`mx-auto max-w-[1100px] px-4 sm:px-6 ${compact ? "py-12" : "py-1"} text-left`}
       aria-labelledby={compact ? "home-experience-title" : "experience-title"}
     >
       <header className="mb-12 flex flex-col items-center gap-5 text-center">

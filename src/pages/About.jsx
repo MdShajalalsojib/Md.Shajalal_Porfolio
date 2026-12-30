@@ -18,7 +18,7 @@ const highlights = [
 function About() {
   return (
     <section
-      className="mx-auto max-w-6xl px-1 py-8 text-left sm:py-12 lg:py-16"
+      className="mx-auto max-w-6xl px-4 py-8 text-left sm:px-6 sm:py-12 lg:px-8 lg:py-16"
       aria-labelledby="about-title"
     >
       <header className="mb-10 text-center sm:mb-14">

@@ -310,7 +310,7 @@ function Projects() {
 
   return (
     <section
-      className="mx-auto max-w-[1340px] py-1 text-left"
+      className="mx-auto max-w-[1340px] px-4 py-1 text-left sm:px-6"
       aria-labelledby="projects-title"
     >
       <header className="flex flex-col items-center gap-5 text-center">
