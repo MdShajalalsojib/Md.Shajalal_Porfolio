@@ -22,12 +22,12 @@ const App = () => {
       "/": {
         title: "Md. Shajalal (Md Shahjalal Sojib) | Web Developer Portfolio",
         description:
-          "Md. Shajalal, also known as Md Shahjalal Sojib, is a web developer. Explore his portfolio, projects, skills, and services.",
+          "Md. Shajalal, also searched as Shajalal or Md Shahjalal Sojib, is a web developer. Explore his portfolio, projects, skills, and services.",
       },
       "/about": {
         title: "About Md. Shajalal | Web Developer",
         description:
-          "Learn about Md. Shajalal, also known as Md Shahjalal Sojib, and his background in web development, React, Next.js, and full stack technologies.",
+          "Learn about Md. Shajalal, also known as Shajalal and Md Shahjalal Sojib, and his background in web development, React, Next.js, and full stack technologies.",
       },
       "/skills": {
         title: "Web Development Skills | Md. Shajalal",
