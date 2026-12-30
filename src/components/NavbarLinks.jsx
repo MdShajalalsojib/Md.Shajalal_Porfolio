@@ -53,7 +53,7 @@ function NavbarLinks({ menuOpen, onNavigate, isLight, onToggleTheme }) {
   return (
     <>
       <nav
-        className="ml-1 flex min-w-0 flex-1 items-center justify-center gap-0 max-[950px]:hidden"
+        className="ml-auto flex min-w-0 items-center justify-end gap-0 max-[1100px]:hidden"
         aria-label="Main navigation"
       >
         {navigationItems.map(({ label, to, icon: Icon }) => {

@@ -77,7 +77,7 @@ function Navbar({ isLight, onToggleTheme }) {
         />
 
         <a
-          
+          className="ml-auto flex shrink-0 items-center justify-center"
           href="https://wa.me/8801732077391"
           target="_blank"
           rel="noreferrer"
@@ -97,7 +97,7 @@ function Navbar({ isLight, onToggleTheme }) {
         />
 
         <button
-          className={`ml-4 hidden h-20 w-20 shrink-0 place-items-center rounded-full border text-2xl shadow-[0_0_14px_rgba(96,48,255,0.4)] transition-all duration-200 max-[950px]:ml-3 max-[950px]:grid max-[950px]:h-16 max-[950px]:w-16 max-[560px]:ml-2 max-[560px]:h-9 max-[560px]:w-9 max-[560px]:text-base ${
+          className={`ml-4 hidden h-20 w-20 shrink-0 place-items-center rounded-full border text-2xl shadow-[0_0_14px_rgba(96,48,255,0.4)] transition-all duration-200 max-[1100px]:ml-3 max-[1100px]:grid max-[1100px]:h-16 max-[1100px]:w-16 max-[560px]:ml-2 max-[560px]:h-9 max-[560px]:w-9 max-[560px]:text-base ${
             isLight
               ? "border-indigo-300 bg-white text-slate-800 hover:border-cyan-500 hover:text-indigo-700"
               : "border-indigo-500 bg-indigo-950/60 text-white hover:border-cyan-300 hover:text-cyan-200"
