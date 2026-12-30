@@ -12,11 +12,7 @@ const highlights = [
     value: "Computer Science & Engineering",
     icon: FaGraduationCap,
   },
-  {
-    label: "Based in",
-    value: "Namapara, Khilkhet, Dhaka, Bangladesh",
-    icon: FaMapMarkerAlt,
-  },
+  
 ];
 
 function About() {
@@ -44,7 +40,7 @@ function About() {
             I’m <span className="font-medium text-white">Md. Shajalal</span>, a
             Computer Science and Engineering student at Green University of
             Bangladesh. I enjoy turning ideas into thoughtful, useful web
-            experiences.
+            experiences. I am also known online as Md Shahjalal Sojib.
           </p>
           <p>
             My interests span{" "}

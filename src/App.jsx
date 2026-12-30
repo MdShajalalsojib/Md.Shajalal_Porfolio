@@ -20,14 +20,14 @@ const App = () => {
   useEffect(() => {
     const pages = {
       "/": {
-        title: "Md. Shajalal | Web Developer Portfolio",
+        title: "Md. Shajalal (Md Shahjalal Sojib) | Web Developer Portfolio",
         description:
-          "Explore Md. Shajalal's web developer portfolio, projects, skills, experience, and services in React, Next.js, JavaScript, and full stack development.",
+          "Md. Shajalal, also known as Md Shahjalal Sojib, is a web developer. Explore his portfolio, projects, skills, and services.",
       },
       "/about": {
         title: "About Md. Shajalal | Web Developer",
         description:
-          "Learn about Md. Shajalal, a web developer focused on building modern web applications with React, Next.js, and full stack technologies.",
+          "Learn about Md. Shajalal, also known as Md Shahjalal Sojib, and his background in web development, React, Next.js, and full stack technologies.",
       },
       "/skills": {
         title: "Web Development Skills | Md. Shajalal",
@@ -78,6 +78,19 @@ const App = () => {
     }
     descriptionTag.content = page.description;
 
+    const updateMetaProperty = (property, content) => {
+      let tag = document.querySelector(`meta[property="${property}"]`);
+      if (!tag) {
+        tag = document.createElement("meta");
+        tag.setAttribute("property", property);
+        document.head.append(tag);
+      }
+      tag.content = content;
+    };
+    updateMetaProperty("og:title", page.title);
+    updateMetaProperty("og:description", page.description);
+    updateMetaProperty("og:url", canonicalUrl);
+
     let canonicalTag = document.querySelector('link[rel="canonical"]');
     if (!canonicalTag) {
       canonicalTag = document.createElement("link");
@@ -90,6 +103,7 @@ const App = () => {
   return (
     <div
       id="top"
+      data-theme={isLight ? "light" : "dark"}
       className={`min-h-screen min-w-[320px] font-sans ${
         isLight ? "bg-slate-50 text-slate-900" : "bg-[#050b23] text-[#f5f7ff]"
       }`}
@@ -98,7 +112,7 @@ const App = () => {
         isLight={isLight}
         onToggleTheme={() => setIsLight((current) => !current)}
       />
-      <main className="min-h-[calc(100vh-78px)] px-6 py-10 text-center">
+      <main className="min-h-[calc(100vh-78px)] px-4 py-8 text-center sm:px-6 sm:py-10">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />

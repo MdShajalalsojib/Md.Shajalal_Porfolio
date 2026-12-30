@@ -51,6 +51,12 @@ function Banner() {
         className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(0deg,rgba(2,8,24,.32),transparent_30%,transparent_75%,rgba(2,8,24,.1))]"
         aria-hidden="true"
       />
+      <img
+        className="pointer-events-none absolute bottom-0 right-0 z-0 h-[72%] max-w-[52%] object-contain object-bottom opacity-20 sm:opacity-30 lg:hidden"
+        src="https://i.ibb.co.com/F4HfWwhR/Polished-Corporate-Portrait-with-Blue-Gradient-Backdrop-1.png"
+        alt=""
+        aria-hidden="true"
+      />
       <div className="relative z-[5] mx-auto grid min-h-[570px] w-full max-w-[1600px] grid-cols-1 items-center px-6 pb-9 pt-7 sm:min-h-[630px] sm:px-10 lg:min-h-[min(680px,calc(100vh-80px))] lg:grid-cols-[1.12fr_.88fr] lg:px-14 xl:px-20">
         <div className="relative z-10 max-w-[850px] pb-4 lg:py-5">
           <div
@@ -105,7 +111,7 @@ function Banner() {
             </a>
           </div>
 
-          <div className="mt-5 grid max-w-[850px] grid-cols-1 gap-3 rounded-[18px] border border-indigo-200/20 bg-[#080f2c]/70 px-4 py-3 text-left shadow-[0_12px_32px_rgba(2,8,24,.24)] backdrop-blur-md sm:mt-5 sm:grid-cols-[1fr_1fr_1.25fr] sm:gap-0 sm:px-2 sm:py-2">
+          <div className="mt-5 grid max-w-[650px] grid-cols-1 gap-3 rounded-[18px] border border-indigo-200/20 bg-[#080f2c]/70 px-4 py-3 text-left shadow-[0_12px_32px_rgba(2,8,24,.24)] backdrop-blur-md sm:mt-5 sm:grid-cols-[1fr_1fr_1.25fr] sm:gap-0 sm:px-2 sm:py-2">
             <div className="flex items-center gap-3 px-2 sm:px-3">
               <FaGraduationCap className="shrink-0 text-3xl text-white" />
               <p className="text-sm leading-tight sm:text-base">
@@ -115,14 +121,7 @@ function Banner() {
                 <br className="hidden sm:block" /> of Bangladesh
               </p>
             </div>
-            <div className="flex items-center gap-3 border-white/20 px-2 sm:border-l sm:border-r sm:px-5">
-              <FaMapMarkerAlt className="shrink-0 text-3xl text-lime-400" />
-              <p className="text-sm leading-tight sm:text-base">
-                Dhaka, Bangladesh
-                <br />
-                <span className="text-slate-300">My Home</span>
-              </p>
-            </div>
+            
             <a
               href="mailto:mdshahjalalsojib@gmail.com"
               className="flex min-w-0 items-center gap-2 px-2 text-white no-underline sm:px-3"

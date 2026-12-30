@@ -129,7 +129,7 @@ function ProjectPreview({ type, label, image, isPrivate }) {
     >
       {image ? (
         <img
-          className="absolute inset-0 h-full w-full object-cover object-top"
+          className="absolute inset-3 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-xl object-cover object-top"
           src={image}
           alt={`${label} website screenshot`}
         />

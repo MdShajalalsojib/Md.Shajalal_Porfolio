@@ -77,7 +77,7 @@ function Navbar({ isLight, onToggleTheme }) {
         />
 
         <a
-          className="ml-auto inline-flex min-h-14 shrink-0 items-center gap-2.5 rounded-[18px] border border-emerald-300/90 bg-gradient-to-br from-emerald-400/20 via-emerald-500/10 to-cyan-400/15 px-4 shadow-[0_0_14px_rgba(0,255,157,0.42),inset_0_1px_0_rgba(255,255,255,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-200 hover:shadow-[0_0_22px_rgba(0,255,157,0.65)] max-[950px]:ml-auto max-[800px]:min-h-11 max-[560px]:h-9 max-[560px]:min-h-9 max-[560px]:w-9 max-[560px]:justify-center max-[560px]:gap-0 max-[560px]:rounded-full max-[560px]:px-0"
+          
           href="https://wa.me/8801732077391"
           target="_blank"
           rel="noreferrer"
@@ -86,13 +86,8 @@ function Navbar({ isLight, onToggleTheme }) {
             aria-hidden="true"
             className="shrink-0 text-[34px] text-[#27ed9a] max-[800px]:text-[27px] max-[560px]:text-[24px]"
           />
-          <span className="whitespace-nowrap text-[12px] font-semibold text-white max-[560px]:hidden">
-            WhatsApp
-          </span>
-          <FaArrowRight
-            aria-hidden="true"
-            className="ml-1 text-[11px] text-white max-[800px]:hidden"
-          />
+           
+           
         </a>
 
         <SocialLinks

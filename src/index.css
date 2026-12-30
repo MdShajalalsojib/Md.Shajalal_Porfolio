@@ -53,6 +53,25 @@
 .project-preview--casa .project-site-image { background: linear-gradient(145deg, #d6c5ad, #f0e0ca 44%, #a5b5aa); color: #8c7057; }
 .project-preview--clinic .project-site-image { background: linear-gradient(135deg, #d3e9ed, #f4f8f6 55%, #c2d9db); color: #2582a0; }
 
+/* Keep page copy and card surfaces readable when the app theme changes. */
+[data-theme="light"] .text-slate-100,
+[data-theme="light"] .text-slate-200 { color: #1e293b; }
+[data-theme="light"] section[aria-labelledby="banner-title"] .text-slate-100 { color: #f1f5f9; }
+[data-theme="light"] .bg-\[\#0c1422\],
+[data-theme="light"] .bg-\[\#080e1d\],
+[data-theme="light"] .bg-\[\#050b23\] { background-color: #fff; }
+[data-theme="light"] .border-slate-700\/50,
+[data-theme="light"] .border-slate-700\/60,
+[data-theme="light"] .border-slate-700\/70 { border-color: #cbd5e1; }
+[data-theme="light"] footer { color: #334155; }
+[data-theme="light"] footer .text-slate-400,
+[data-theme="light"] footer .text-slate-300 { color: #475569; }
+
+@media (max-width: 640px) {
+  .project-preview { padding: .75rem; }
+  .project-preview > img { inset: .75rem; width: calc(100% - 1.5rem); height: calc(100% - 1.5rem); border-radius: .75rem; }
+}
+
 @media (min-width: 768px) {
   .project-preview { aspect-ratio: 4 / 3.15; padding: 1.25rem; }
   .project-site { min-height: 205px; padding: 14px 18px; }

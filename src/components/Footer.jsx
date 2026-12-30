@@ -12,13 +12,16 @@ const footerLinks = [
   { label: "Skills", to: "/skills" },
   { label: "Projects", to: "/projects" },
   { label: "Education", to: "/education" },
+  { label: "Experience", to: "/experience" },
+  { label: "Coding", to: "/coding" },
+  { label: "Services", to: "/services" },
   { label: "Contact", to: "/contact" },
 ];
 
 function Footer() {
   return (
     <footer className="mt-16 border-t border-slate-700/60 bg-[#080e1d] text-slate-300">
-      <div className="mx-auto grid max-w-[1340px] gap-10 px-6 py-12 md:grid-cols-[1.2fr_.8fr_1fr] md:gap-12">
+      <div className="mx-auto grid max-w-[1340px] gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.2fr_.8fr_1fr] md:gap-12">
         <div>
           <Link
             to="/"
@@ -82,7 +85,7 @@ function Footer() {
       </div>
 
       <div className="border-t border-slate-800">
-        <div className="mx-auto flex max-w-[1340px] flex-wrap items-center justify-between gap-4 px-6 py-5 text-xs text-slate-500">
+        <div className="mx-auto flex max-w-[1340px] flex-wrap items-center justify-between gap-4 px-4 py-5 text-xs text-slate-500 sm:px-6">
           <p>© {new Date().getFullYear()} Md. Shajalal. All rights reserved.</p>
           <a
             href="#top"
